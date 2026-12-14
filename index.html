@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,follow" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+    <meta http-equiv="refresh" content="0;url=https://www.milred.ru/" />
+    <link rel="canonical" href="https://www.milred.ru/" />
+    <title>Милред — переход на сайт</title>
+    <style>
+      :root { color-scheme: light; font-family: Arial, sans-serif; }
+      body { min-height: 100vh; margin: 0; display: grid; place-items: center; background: #f3f5f1; color: #17352b; }
+      main { max-width: 34rem; padding: 2rem; text-align: center; }
+      a { color: #27604d; text-underline-offset: .2em; }
+    </style>
+    <script>
+      (() => {
+        const target = new URL("https://www.milred.ru/");
+        target.pathname = window.location.pathname;
+        target.search = window.location.search;
+        target.hash = window.location.hash;
+        window.location.replace(target.href);
+      })();
+    </script>
+  </head>
+  <body>
+    <main>
+      <p>Переходим на сайт Милред…</p>
+      <p><a href="https://www.milred.ru/">Открыть сайт</a></p>
+    </main>
+  </body>
+</html>
